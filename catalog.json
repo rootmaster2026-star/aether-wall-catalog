@@ -1,7 +1,33 @@
 {
-  "catalogVersion": 1,
+  "catalogVersion": 2,
   "updatedAt": "2026-12-22",
   "scenes": [
+    {
+      "id": "manhattan_night",
+      "version": 1,
+      "title": "Манхэттен 4K",
+      "subtitle": "Реальные высотки и потоки фар",
+      "accentHex": "#FF8E3C",
+      "type": "hybrid",
+      "supportsPalette": true,
+      "paletteTitle": "Тон города",
+      "paletteLabels": ["Реализм", "Кибер", "Изумруд", "Нуар"],
+      "shaderUrl": "scenes/manhattan_night/shader.frag",
+      "bgImageUrl": "scenes/manhattan_night/bg.jpg"
+    },
+    {
+      "id": "earth_nasa",
+      "version": 1,
+      "title": "Земля NASA",
+      "subtitle": "Реальная карта и огни городов",
+      "accentHex": "#3FA9FF",
+      "type": "hybrid",
+      "supportsPalette": true,
+      "paletteTitle": "Освещение",
+      "paletteLabels": ["По часам", "Закат", "Рассвет", "Ночь"],
+      "shaderUrl": "scenes/earth_nasa/shader.frag",
+      "bgImageUrl": "scenes/earth_nasa/earth_day_night.jpg"
+    },
     {
       "id": "cyber_highway",
       "version": 1,
