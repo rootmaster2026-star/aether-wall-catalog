@@ -1,0 +1,42 @@
+{
+  "catalogVersion": 1,
+  "updatedAt": "2026-12-22",
+  "scenes": [
+    {
+      "id": "cyber_highway",
+      "version": 1,
+      "title": "Кибер-трасса",
+      "subtitle": "Неон, закат и 3D-дорога",
+      "accentHex": "#FF3B9A",
+      "type": "shader",
+      "supportsPalette": true,
+      "paletteTitle": "Стиль трассы",
+      "paletteLabels": ["Синтвейв", "Кибер", "Изумруд", "Золото"],
+      "shaderUrl": "scenes/cyber_highway/shader.frag"
+    },
+    {
+      "id": "ocean_storm",
+      "version": 1,
+      "title": "Буря и маяк",
+      "subtitle": "Волны, луч маяка и молнии",
+      "accentHex": "#38B6FF",
+      "type": "shader",
+      "supportsPalette": true,
+      "paletteTitle": "Атмосфера бури",
+      "paletteLabels": ["Север", "Гроза", "Бездна", "Янтарь"],
+      "shaderUrl": "scenes/ocean_storm/shader.frag"
+    },
+    {
+      "id": "matrix_pulse",
+      "version": 1,
+      "title": "Цифровой дождь",
+      "subtitle": "AMOLED-матрица 120 Гц",
+      "accentHex": "#2CE59B",
+      "type": "shader",
+      "supportsPalette": true,
+      "paletteTitle": "Цвет потоков",
+      "paletteLabels": ["Матрица", "Кибер", "Неон", "Золото"],
+      "shaderUrl": "scenes/matrix_pulse/shader.frag"
+    }
+  ]
+}
